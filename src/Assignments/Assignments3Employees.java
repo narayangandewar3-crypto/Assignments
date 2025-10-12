@@ -1,6 +1,6 @@
 package Assignments;
 
-public class Employees {
+public class Assignments3Employees {
 	
 	/*Create an Employees class that stores the following employee names and IDs in separate variables:
     • Employee Names: "Bharath", "ABC", "XYZ"*/

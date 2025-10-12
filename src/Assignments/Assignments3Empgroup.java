@@ -1,10 +1,10 @@
 package Assignments;
 
-public class EmpGroups {
+public class Assignments3Empgroup {
 
 	public static void main(String[] args) {
 		//Create Employees object
-		Employees emp = new Employees();
+		Assignments3Employees emp = new Assignments3Employees();
 		
 		 // Arrays to store employee names 
 		String[] empNames = emp.employeeNames;
