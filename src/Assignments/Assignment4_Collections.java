@@ -107,9 +107,9 @@ public class Assignment4_Collections {
 		
 		//Employee1,2,3 details are added under List (empList )
 		List<Map<String, String>> empList = new ArrayList<Map<String, String>>();
-		empList .add(JohnDoe);
-		empList .add(JaneSmith);
-		empList .add(MikeBrown);
+		empList .add(e1);
+		empList .add(e2);
+		empList .add(e3);
 		
 		System.out.println("Full employees Details" + empList );
 		
@@ -159,9 +159,9 @@ public class Assignment4_Collections {
 		
 		//Product1,2,3 details are added under List (productList )
 		List<Map<String, String>> productList = new ArrayList<Map<String, String>>();
-		productList .add(JohnDoe);
-		productList .add(JaneSmith);
-		productList .add(MikeBrown);
+		productList .add(p1);
+		productList .add(p2);
+		productList .add(p3);
 		
 		System.out.println("Full employees Details" + productList );
 		
