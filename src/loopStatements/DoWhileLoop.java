@@ -19,7 +19,7 @@ public class DoWhileLoop {
 			System.out.println("Refresh the Page");
 			i++;
 		}while(i>0);
-
+        
 	}
 
 }

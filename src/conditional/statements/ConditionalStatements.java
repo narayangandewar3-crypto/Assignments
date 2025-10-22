@@ -8,7 +8,7 @@ public class ConditionalStatements {
 	
 	//If-else conditional statements ==> If-else conditional statements will be used when we do not know the result of the condition before itself.
 		
-	//Switch-Case Conditional Statements ==> witch-Case conditional statements will be used when we  know the result of the condition, and when we want to select a particular option among multiple.
+	//Switch-Case Conditional Statements ==> Switch-Case conditional statements will be used when we  know the result of the condition, and when we want to select a particular option among multiple.
 	
 
 	public static void main(String[] args) {
